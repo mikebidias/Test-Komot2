@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { Link, useNavigate } from 'react-router-dom'
 import { useAuthStore } from '@/stores/authStore'
+import { usePrefsStore } from '@/stores/prefsStore'
 import { Button } from '@/components/ui/Button'
 import type { UserRole } from '@/types'
 import { AuthLayout } from './AuthLayout'
@@ -17,6 +18,7 @@ export function LoginPage() {
 
   const signInAs = async (role: UserRole) => {
     const user = await verifyOtp('000000', { role })
+    usePrefsStore.getState().setPref('city', user.city)
     navigate(HOME_BY_ROLE[user.role])
   }
 
@@ -27,6 +29,7 @@ export function LoginPage() {
         phoneSubtitle={t('auth.loginSubtitle')}
         onVerified={async (code) => {
           const user = await verifyOtp(code)
+          usePrefsStore.getState().setPref('city', user.city)
           navigate(HOME_BY_ROLE[user.role])
         }}
         onGoogle={async () => {

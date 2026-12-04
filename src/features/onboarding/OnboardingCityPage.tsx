@@ -4,6 +4,7 @@ import { useNavigate } from 'react-router-dom'
 import { Button } from '@/components/ui/Button'
 import { Icon } from '@/shared/icons/registry'
 import { useAuthStore } from '@/stores/authStore'
+import { usePrefsStore } from '@/stores/prefsStore'
 import { MOCK_ESTABLISHMENTS } from '@/mocks/data'
 import type { City } from '@/types'
 import { OnboardingLayout } from './OnboardingLayout'
@@ -66,6 +67,7 @@ export function OnboardingCityPage() {
         className="w-full"
         onClick={() => {
           updateProfile({ city: selected })
+          usePrefsStore.getState().setPref('city', selected)
           navigate('/onboarding/interests')
         }}
       >

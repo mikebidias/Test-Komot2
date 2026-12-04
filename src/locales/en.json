@@ -16,7 +16,8 @@
     "seeMore": "See more",
     "km": "km",
     "reviews": "reviews",
-    "guest": "Guest"
+    "guest": "Guest",
+    "soon": "Soon"
   },
   "nav": {
     "home": "Home",
@@ -24,7 +25,9 @@
     "favorites": "Favorites",
     "reviews": "Reviews",
     "profile": "Profile",
-    "settings": "Settings"
+    "settings": "Settings",
+    "myEstablishment": "My venue",
+    "admin": "Admin"
   },
   "landing": {
     "navHome": "Home",
@@ -113,7 +116,10 @@
     "createAccount": "Create an account",
     "favoritesGate": "Create an account to save your favorites",
     "reviewGate": "Create an account to leave a review",
-    "later": "Later"
+    "later": "Later",
+    "voteGate": "Create an account to vote on a review",
+    "reportGate": "Create an account to report a review",
+    "myReviewsGate": "Create an account to find your reviews"
   },
   "validation": {
     "phone": "Invalid number. E.g. 6 99 99 99 99",
@@ -123,7 +129,9 @@
     "otp": "Enter all 6 digits of the code",
     "lat": "Invalid latitude (between -90 and 90)",
     "lng": "Invalid longitude (between -180 and 180)",
-    "cgu": "You must accept the business terms"
+    "cgu": "You must accept the business terms",
+    "rating": "Pick a rating",
+    "reviewText": "Your review must be between {{min}} and {{max}} characters"
   },
   "cities": {
     "douala": "Douala",
@@ -244,5 +252,274 @@
     "doneBody": "Your account is ready. Go out. Discover. Live.",
     "goHome": "Discover Komot",
     "step": "Step {{current}} of {{total}}"
+  },
+  "status": {
+    "open": "Open",
+    "closed": "Closed",
+    "openUntil": "Open until {{time}}",
+    "opensAt": "Opens at {{time}}",
+    "opensDayAt": "Opens {{day}} at {{time}}",
+    "verified": "Verified",
+    "new": "New",
+    "popular": "Popular"
+  },
+  "ambiance": {
+    "ac": "Air conditioning",
+    "terrace": "Terrace",
+    "live": "Live music",
+    "dj": "DJ"
+  },
+  "transport": {
+    "car": "By car",
+    "walk": "On foot",
+    "moto": "Motorbike",
+    "taxi": "Taxi"
+  },
+  "city": {
+    "title": "Choose your city",
+    "welcome": "Welcome to {{city}}"
+  },
+  "home": {
+    "morning": "Good morning",
+    "afternoon": "Good afternoon",
+    "evening": "Good evening",
+    "greetingName": "{{greeting}}, {{name}}",
+    "tagline": "Where are we going out tonight?",
+    "locationOn": "Location turned on",
+    "locationOff": "Couldn't get your position. Check the location permission in your browser.",
+    "nearMe": "Near me",
+    "useMyPosition": "Use my location",
+    "categories": "Categories",
+    "trending": "Trending in {{city}}",
+    "section": {
+      "restaurant": "Popular restaurants",
+      "snack": "Snack bars",
+      "club": "Nightclubs"
+    }
+  },
+  "search": {
+    "placeholder": "Search a venue, a neighborhood, a dish...",
+    "clear": "Clear search",
+    "nearMe": "Search around me",
+    "suggestions": "Suggestions",
+    "noSuggestion": "No suggestion for \"{{q}}\". Press Enter to search anyway.",
+    "type": {
+      "establishment": "Venue",
+      "neighborhood": "Neighborhood",
+      "category": "Category",
+      "dish": "Dish"
+    },
+    "recent": "Recent searches",
+    "clearAll": "Clear all",
+    "removeItem": "Remove \"{{q}}\" from history",
+    "popular": "Popular searches"
+  },
+  "results": {
+    "forQuery": "Results for \"{{q}}\"",
+    "explore": "Explore {{city}}",
+    "count_one": "{{count}} result",
+    "count_other": "{{count}} results",
+    "sortBy": "Sort by",
+    "sort": {
+      "relevance": "Relevance",
+      "distance": "Distance (near me)",
+      "rating": "Top rated",
+      "price": "Price: low to high"
+    },
+    "filters": "Filters",
+    "view": "View",
+    "view_list": "List",
+    "view_map": "Map",
+    "emptyTitle": "No venue found",
+    "emptyBody": "Try another neighborhood or category, or remove a few filters.",
+    "loadMore": "Load more",
+    "seenAll": "You've seen it all!",
+    "needLocation": "Turn on your location to sort by distance.",
+    "recenter": "Recenter on my position",
+    "showCount_one": "Show {{count}} result",
+    "showCount_other": "Show {{count}} results"
+  },
+  "filters": {
+    "neighborhood": "Neighborhood",
+    "minRating": "Minimum rating",
+    "anyRating": "Any rating",
+    "openNow": "Open now",
+    "openNowHint": "Hide closed venues",
+    "ambiance": "Atmosphere",
+    "distance": "Distance",
+    "limitDistance": "Limit distance",
+    "within": "Within {{d}}",
+    "removeLimit": "Remove limit",
+    "reset": "Reset filters"
+  },
+  "establishment": {
+    "whatsappMessage": "Hello, I'm contacting you from Komot about {{name}}.",
+    "prevPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "openPhoto": "Open photo {{n}}",
+    "allPhotos": "See all {{count}} photos",
+    "location": "Location",
+    "viewMap": "View larger",
+    "coordsCopied": "Coordinates copied",
+    "copyFailed": "Couldn't copy",
+    "copyCoords": "Copy",
+    "reportPosition": "Report a wrong position",
+    "notFoundTitle": "This venue is no longer available",
+    "notFoundBody": "The listing may have been removed or the link is wrong.",
+    "shareText": "Check out {{name}} on Komot",
+    "linkCopied": "Link copied",
+    "share": "Share",
+    "distance": "Distance",
+    "distanceFromYou": "{{d}} from you",
+    "estimate": "Straight-line estimates, traffic not included.",
+    "enableLocation": "Turn on your location to see distance and travel time.",
+    "hours": "Opening hours",
+    "menu": "Menu",
+    "about": "About",
+    "readMore": "Read more",
+    "readLess": "Read less",
+    "photos": "Photos"
+  },
+  "favorites": {
+    "added": "Added to your favorites",
+    "removed": "Removed from your favorites",
+    "undo": "Undo",
+    "remove": "Remove from favorites",
+    "add": "Add to favorites",
+    "all": "All",
+    "lists": "My lists",
+    "emptyTitle": "No favorites yet",
+    "emptyBody": "Tap the heart on a venue to find it here.",
+    "sort": {
+      "recent": "Recently added",
+      "rating": "Top rated",
+      "alpha": "Alphabetical",
+      "distance": "Distance"
+    },
+    "addToList": "Add to a list",
+    "noListsYet": "You don't have any list yet. Create your first one below.",
+    "newList": "New list",
+    "listPlaceholder": "My restaurants, Nights out...",
+    "create": "Create",
+    "listCreated": "List created",
+    "listDeleted": "List deleted",
+    "rename": "Rename list",
+    "deleteList": "Delete list",
+    "listEmpty": "This list is empty",
+    "addPlaces": "Add venues",
+    "removeFromList": "Remove from list",
+    "listName": "List name",
+    "noListsTitle": "Create your first list",
+    "noListsBody": "Group your favorites: \"My restaurants\", \"Nights out\"...",
+    "placesCount_one": "{{count}} venue",
+    "placesCount_other": "{{count}} venues"
+  },
+  "reviews": {
+    "reportTitle": "Report this review",
+    "reportSent": "Thanks, we're looking into this review",
+    "reportSend": "Send report",
+    "reportComment": "Details (optional)",
+    "reason": {
+      "spam": "Spam or advertising",
+      "offensive": "Offensive content",
+      "offTopic": "Off topic",
+      "fake": "Fake review",
+      "other": "Other"
+    },
+    "pending": "Under review",
+    "rejected": "Not published",
+    "ownerReply": "Owner's reply",
+    "helpful": "Helpful review",
+    "notHelpful": "Not helpful",
+    "report": "Report",
+    "edit": "Edit",
+    "delete": "Delete",
+    "summary": "Review summary",
+    "write": "Write a review",
+    "titleFor": "Reviews",
+    "sortBy": "Sort reviews",
+    "sort": {
+      "recent": "Most recent",
+      "helpful": "Most helpful",
+      "best": "Highest rated",
+      "worst": "Lowest rated"
+    },
+    "emptyTitle": "No reviews here",
+    "emptyBody": "Be the first to review this venue.",
+    "writeTitle": "Write a review",
+    "editTitle": "Edit my review",
+    "yourRating": "Your rating",
+    "yourReview": "Your review",
+    "placeholder": "Share your experience: the vibe, the service, the prices...",
+    "photosOptional": "Add photos (optional, {{max}} max)",
+    "publishedAs": "Your review will be published as {{name}}.",
+    "moderationNote": "Every review is checked before publication.",
+    "publish": "Publish my review",
+    "update": "Save changes",
+    "thanks": "Thanks! Your review is being checked.",
+    "mine": "My reviews",
+    "noneTitle": "You haven't reviewed anything yet",
+    "noneBody": "Share your experience to help others go out with confidence.",
+    "deleted": "Review deleted"
+  },
+  "report": {
+    "title": "Report an error",
+    "sent": "Thanks, we're checking the position",
+    "send": "Send report",
+    "problem": "What's the problem?",
+    "reason": {
+      "pinWrong": "The pin is misplaced",
+      "addressWrong": "The address is wrong",
+      "closedDown": "The venue no longer exists",
+      "moved": "The venue has moved",
+      "other": "Other"
+    },
+    "suggested": "Suggested position (optional)",
+    "comment": "Comment (optional)"
+  },
+  "route": {
+    "title": "Get directions",
+    "to": "To:",
+    "chooseApp": "Choose an app",
+    "googleSub": "Opens the app or website",
+    "osmSub": "Free, open source",
+    "komot": "Komot map",
+    "komotSub": "Stays in the app",
+    "open": "Open directions",
+    "transport": "Mode of transport"
+  },
+  "profile": {
+    "darkMode": "Dark mode",
+    "language": "Language",
+    "guestTitle": "You're browsing as a guest",
+    "guestBody": "Create an account to save favorites, write reviews and get your profile.",
+    "memberSince": "Member since {{date}}",
+    "edit": "Edit my profile",
+    "saved": "Profile updated",
+    "notifUnsupported": "Your browser doesn't support notifications",
+    "notifDenied": "Notifications blocked: allow them in your browser settings",
+    "dataSaver": "Data saver mode",
+    "help": "Help and support",
+    "version": "Version {{v}}",
+    "logout": "Log out"
+  },
+  "mapPrefs": {
+    "title": "Map preferences",
+    "location": "Location",
+    "allowLocation": "Allow location",
+    "provider": "Directions app",
+    "ask": "Always ask",
+    "askHint": "You choose every time",
+    "units": "Distance units",
+    "km": "Kilometers (km)",
+    "mi": "Miles (mi)",
+    "transport": "Default mode of transport",
+    "proximity": "Proximity notifications",
+    "proximityHint": "Alert me when I'm near a favorite"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "emptyTitle": "No news for now",
+    "emptyBody": "You'll be notified here when someone replies to your review or a favorite runs a promo."
   }
 }

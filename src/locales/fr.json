@@ -16,7 +16,8 @@
     "seeMore": "Voir plus",
     "km": "km",
     "reviews": "avis",
-    "guest": "Invité"
+    "guest": "Invité",
+    "soon": "Bientôt"
   },
   "nav": {
     "home": "Accueil",
@@ -24,7 +25,9 @@
     "favorites": "Favoris",
     "reviews": "Avis",
     "profile": "Profil",
-    "settings": "Paramètres"
+    "settings": "Paramètres",
+    "myEstablishment": "Mon établissement",
+    "admin": "Administration"
   },
   "landing": {
     "navHome": "Accueil",
@@ -113,7 +116,10 @@
     "createAccount": "Créer un compte",
     "favoritesGate": "Crée un compte pour sauvegarder tes favoris",
     "reviewGate": "Crée un compte pour donner ton avis",
-    "later": "Plus tard"
+    "later": "Plus tard",
+    "voteGate": "Crée un compte pour voter sur un avis",
+    "reportGate": "Crée un compte pour signaler un avis",
+    "myReviewsGate": "Crée un compte pour retrouver tes avis"
   },
   "validation": {
     "phone": "Numéro invalide. Ex : 6 99 99 99 99",
@@ -123,7 +129,9 @@
     "otp": "Saisis les 6 chiffres du code",
     "lat": "Latitude invalide (entre -90 et 90)",
     "lng": "Longitude invalide (entre -180 et 180)",
-    "cgu": "Tu dois accepter les CGU pro"
+    "cgu": "Tu dois accepter les CGU pro",
+    "rating": "Choisis une note",
+    "reviewText": "Ton avis doit contenir entre {{min}} et {{max}} caractères"
   },
   "cities": {
     "douala": "Douala",
@@ -244,5 +252,274 @@
     "doneBody": "Ton compte est prêt. Sors, découvre, vis.",
     "goHome": "Découvrir Komot",
     "step": "Étape {{current}} sur {{total}}"
+  },
+  "status": {
+    "open": "Ouvert",
+    "closed": "Fermé",
+    "openUntil": "Ouvert jusqu'à {{time}}",
+    "opensAt": "Ouvre à {{time}}",
+    "opensDayAt": "Ouvre {{day}} à {{time}}",
+    "verified": "Vérifié",
+    "new": "Nouveau",
+    "popular": "Populaire"
+  },
+  "ambiance": {
+    "ac": "Climatisation",
+    "terrace": "Terrasse",
+    "live": "Live music",
+    "dj": "DJ"
+  },
+  "transport": {
+    "car": "En voiture",
+    "walk": "À pied",
+    "moto": "Moto",
+    "taxi": "Taxi"
+  },
+  "city": {
+    "title": "Choisis ta ville",
+    "welcome": "Bienvenue à {{city}}"
+  },
+  "home": {
+    "morning": "Bonjour",
+    "afternoon": "Bon après-midi",
+    "evening": "Bonsoir",
+    "greetingName": "{{greeting}}, {{name}}",
+    "tagline": "Où on komot ce soir ?",
+    "locationOn": "Localisation activée",
+    "locationOff": "Impossible d'obtenir ta position. Vérifie l'autorisation de localisation dans ton navigateur.",
+    "nearMe": "Près de moi",
+    "useMyPosition": "Utiliser ma position",
+    "categories": "Catégories",
+    "trending": "Tendance à {{city}}",
+    "section": {
+      "restaurant": "Restaurants populaires",
+      "snack": "Snacks-bars",
+      "club": "Boîtes de nuit"
+    }
+  },
+  "search": {
+    "placeholder": "Rechercher un lieu, un quartier, un plat...",
+    "clear": "Effacer la recherche",
+    "nearMe": "Rechercher autour de moi",
+    "suggestions": "Suggestions",
+    "noSuggestion": "Aucune suggestion pour « {{q}} ». Appuie sur Entrée pour lancer la recherche.",
+    "type": {
+      "establishment": "Établissement",
+      "neighborhood": "Quartier",
+      "category": "Catégorie",
+      "dish": "Plat"
+    },
+    "recent": "Recherches récentes",
+    "clearAll": "Tout effacer",
+    "removeItem": "Retirer « {{q}} » de l'historique",
+    "popular": "Recherches populaires"
+  },
+  "results": {
+    "forQuery": "Résultats pour « {{q}} »",
+    "explore": "Explorer {{city}}",
+    "count_one": "{{count}} résultat",
+    "count_other": "{{count}} résultats",
+    "sortBy": "Trier par",
+    "sort": {
+      "relevance": "Pertinence",
+      "distance": "Distance (près de moi)",
+      "rating": "Meilleures notes",
+      "price": "Prix croissant"
+    },
+    "filters": "Filtres",
+    "view": "Affichage",
+    "view_list": "Liste",
+    "view_map": "Carte",
+    "emptyTitle": "Aucun lieu trouvé",
+    "emptyBody": "Essaie un autre quartier, une autre catégorie ou retire quelques filtres.",
+    "loadMore": "Charger plus",
+    "seenAll": "Tu as tout vu !",
+    "needLocation": "Active ta localisation pour trier par distance.",
+    "recenter": "Recentrer sur ma position",
+    "showCount_one": "Voir {{count}} résultat",
+    "showCount_other": "Voir {{count}} résultats"
+  },
+  "filters": {
+    "neighborhood": "Quartier",
+    "minRating": "Note minimum",
+    "anyRating": "Toutes les notes",
+    "openNow": "Ouvert maintenant",
+    "openNowHint": "Masquer les lieux fermés",
+    "ambiance": "Ambiance",
+    "distance": "Distance",
+    "limitDistance": "Limiter la distance",
+    "within": "Dans un rayon de {{d}}",
+    "removeLimit": "Retirer la limite",
+    "reset": "Réinitialiser les filtres"
+  },
+  "establishment": {
+    "whatsappMessage": "Bonjour, je vous contacte depuis Komot au sujet de {{name}}.",
+    "prevPhoto": "Photo précédente",
+    "nextPhoto": "Photo suivante",
+    "openPhoto": "Ouvrir la photo {{n}}",
+    "allPhotos": "Voir les {{count}} photos",
+    "location": "Localisation",
+    "viewMap": "Voir en grand",
+    "coordsCopied": "Coordonnées copiées",
+    "copyFailed": "Impossible de copier",
+    "copyCoords": "Copier",
+    "reportPosition": "Signaler une erreur de position",
+    "notFoundTitle": "Ce lieu n'est plus disponible",
+    "notFoundBody": "La fiche a peut-être été supprimée ou le lien est incorrect.",
+    "shareText": "Découvre {{name}} sur Komot",
+    "linkCopied": "Lien copié",
+    "share": "Partager",
+    "distance": "Distance",
+    "distanceFromYou": "À {{d}} de toi",
+    "estimate": "Durées estimées à vol d'oiseau, hors embouteillages.",
+    "enableLocation": "Active ta localisation pour voir la distance et le temps de trajet.",
+    "hours": "Horaires",
+    "menu": "Menu",
+    "about": "À propos",
+    "readMore": "Lire plus",
+    "readLess": "Lire moins",
+    "photos": "Photos"
+  },
+  "favorites": {
+    "added": "Ajouté à tes favoris",
+    "removed": "Retiré de tes favoris",
+    "undo": "Annuler",
+    "remove": "Retirer des favoris",
+    "add": "Ajouter aux favoris",
+    "all": "Tous",
+    "lists": "Mes listes",
+    "emptyTitle": "Aucun favori pour l'instant",
+    "emptyBody": "Touche le cœur d'un lieu pour le retrouver ici.",
+    "sort": {
+      "recent": "Ajoutés récemment",
+      "rating": "Meilleures notes",
+      "alpha": "Ordre alphabétique",
+      "distance": "Distance"
+    },
+    "addToList": "Ajouter à une liste",
+    "noListsYet": "Tu n'as pas encore de liste. Crée ta première ci-dessous.",
+    "newList": "Nouvelle liste",
+    "listPlaceholder": "Mes restos, Soirées...",
+    "create": "Créer",
+    "listCreated": "Liste créée",
+    "listDeleted": "Liste supprimée",
+    "rename": "Renommer la liste",
+    "deleteList": "Supprimer la liste",
+    "listEmpty": "Cette liste est vide",
+    "addPlaces": "Ajouter des lieux",
+    "removeFromList": "Retirer de la liste",
+    "listName": "Nom de la liste",
+    "noListsTitle": "Crée ta première liste",
+    "noListsBody": "Regroupe tes favoris : « Mes restos », « Mes soirées »...",
+    "placesCount_one": "{{count}} lieu",
+    "placesCount_other": "{{count}} lieux"
+  },
+  "reviews": {
+    "reportTitle": "Signaler cet avis",
+    "reportSent": "Merci, on vérifie cet avis",
+    "reportSend": "Envoyer le signalement",
+    "reportComment": "Précisions (optionnel)",
+    "reason": {
+      "spam": "Spam ou publicité",
+      "offensive": "Contenu offensant",
+      "offTopic": "Hors sujet",
+      "fake": "Faux avis",
+      "other": "Autre"
+    },
+    "pending": "En cours de vérification",
+    "rejected": "Non publié",
+    "ownerReply": "Réponse du propriétaire",
+    "helpful": "Avis utile",
+    "notHelpful": "Avis pas utile",
+    "report": "Signaler",
+    "edit": "Modifier",
+    "delete": "Supprimer",
+    "summary": "Résumé des avis",
+    "write": "Donner mon avis",
+    "titleFor": "Avis",
+    "sortBy": "Trier les avis",
+    "sort": {
+      "recent": "Plus récents",
+      "helpful": "Plus utiles",
+      "best": "Meilleures notes",
+      "worst": "Notes les plus basses"
+    },
+    "emptyTitle": "Aucun avis ici",
+    "emptyBody": "Sois le premier à donner ton avis sur ce lieu.",
+    "writeTitle": "Donner mon avis",
+    "editTitle": "Modifier mon avis",
+    "yourRating": "Ta note",
+    "yourReview": "Ton avis",
+    "placeholder": "Partage ton expérience : l'ambiance, le service, les prix...",
+    "photosOptional": "Ajouter des photos (optionnel, {{max}} max)",
+    "publishedAs": "Ton avis sera publié sous le nom {{name}}.",
+    "moderationNote": "Chaque avis est vérifié avant publication.",
+    "publish": "Publier mon avis",
+    "update": "Enregistrer les modifications",
+    "thanks": "Merci ! Ton avis est en cours de vérification.",
+    "mine": "Mes avis",
+    "noneTitle": "Tu n'as pas encore donné d'avis",
+    "noneBody": "Partage ton expérience pour aider les autres à bien sortir.",
+    "deleted": "Avis supprimé"
+  },
+  "report": {
+    "title": "Signaler une erreur",
+    "sent": "Merci, on vérifie la position",
+    "send": "Envoyer le signalement",
+    "problem": "Quel est le problème ?",
+    "reason": {
+      "pinWrong": "Le repère est mal placé",
+      "addressWrong": "L'adresse est incorrecte",
+      "closedDown": "Le lieu n'existe plus",
+      "moved": "Le lieu a déménagé",
+      "other": "Autre"
+    },
+    "suggested": "Position suggérée (optionnel)",
+    "comment": "Commentaire (optionnel)"
+  },
+  "route": {
+    "title": "Tracer l'itinéraire",
+    "to": "Vers :",
+    "chooseApp": "Choisir l'application",
+    "googleSub": "Ouvre l'application ou le site",
+    "osmSub": "Gratuit, open source",
+    "komot": "Carte Komot",
+    "komotSub": "Reste dans l'application",
+    "open": "Ouvrir l'itinéraire",
+    "transport": "Mode de transport"
+  },
+  "profile": {
+    "darkMode": "Mode sombre",
+    "language": "Langue",
+    "guestTitle": "Tu navigues en invité",
+    "guestBody": "Crée un compte pour enregistrer tes favoris, donner ton avis et retrouver ton profil.",
+    "memberSince": "Membre depuis {{date}}",
+    "edit": "Modifier mon profil",
+    "saved": "Profil mis à jour",
+    "notifUnsupported": "Ton navigateur ne gère pas les notifications",
+    "notifDenied": "Notifications refusées : autorise-les dans les réglages du navigateur",
+    "dataSaver": "Mode économie de data",
+    "help": "Aide et support",
+    "version": "Version {{v}}",
+    "logout": "Se déconnecter"
+  },
+  "mapPrefs": {
+    "title": "Préférences de carte",
+    "location": "Localisation",
+    "allowLocation": "Autoriser la localisation",
+    "provider": "Application d'itinéraire",
+    "ask": "Toujours demander",
+    "askHint": "Tu choisis à chaque fois",
+    "units": "Unités de distance",
+    "km": "Kilomètres (km)",
+    "mi": "Miles (mi)",
+    "transport": "Mode de transport par défaut",
+    "proximity": "Notifications de proximité",
+    "proximityHint": "M'avertir quand je suis près d'un favori"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "emptyTitle": "Pas de nouvelles pour l'instant",
+    "emptyBody": "Tu seras prévenu ici quand on répond à ton avis ou qu'un favori propose une offre."
   }
 }

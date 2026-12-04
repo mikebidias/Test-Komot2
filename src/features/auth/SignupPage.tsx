@@ -5,6 +5,7 @@ import { useForm, Controller } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
 import { useAuthStore } from '@/stores/authStore'
+import { usePrefsStore } from '@/stores/prefsStore'
 import { Button } from '@/components/ui/Button'
 import { Input } from '@/components/ui/Input'
 import { ImageUpload } from '@/components/ui/ImageUpload'
@@ -40,6 +41,7 @@ export function SignupPage() {
 
   const onSubmit = async (values: FormValues) => {
     await verifyOtp('000000', { name: values.name, city: values.city as City })
+    usePrefsStore.getState().setPref('city', values.city as City)
     navigate('/onboarding')
   }
 
