@@ -1,4 +1,4 @@
-import { forwardRef, type InputHTMLAttributes } from 'react'
+import { forwardRef, useId, type InputHTMLAttributes } from 'react'
 import { Icon } from '@/shared/icons/registry'
 
 /** Saisie d'un numéro camerounais : préfixe +237 fixe, 9 chiffres, groupés "6 99 99 99 99". */
@@ -17,9 +17,11 @@ interface PhoneInputProps extends Omit<InputHTMLAttributes<HTMLInputElement>, 'o
 }
 
 export const PhoneInput = forwardRef<HTMLInputElement, PhoneInputProps>(function PhoneInput(
-  { value, onChange, label, error, id = 'phone', ...props },
+  { value, onChange, label, error, id: idProp, ...props },
   ref
 ) {
+  const autoId = useId()
+  const id = idProp ?? autoId
   return (
     <div className="flex flex-col gap-1.5 w-full">
       {label && (

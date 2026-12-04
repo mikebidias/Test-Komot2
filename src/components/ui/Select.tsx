@@ -1,11 +1,12 @@
-import { forwardRef, type SelectHTMLAttributes } from 'react'
+import { forwardRef, useId, type SelectHTMLAttributes } from 'react'
 import { Icon } from '@/shared/icons/registry'
 
 export const Select = forwardRef<
   HTMLSelectElement,
   SelectHTMLAttributes<HTMLSelectElement> & { label?: string; error?: string; placeholder?: string }
 >(function Select({ label, error, placeholder, id, children, className = '', ...props }, ref) {
-  const selectId = id ?? props.name
+  const autoId = useId()
+  const selectId = id ?? props.name ?? autoId
   return (
     <div className="flex flex-col gap-1.5 w-full">
       {label && (

@@ -1,10 +1,11 @@
-import { forwardRef, type TextareaHTMLAttributes } from 'react'
+import { forwardRef, useId, type TextareaHTMLAttributes } from 'react'
 
 export const Textarea = forwardRef<
   HTMLTextAreaElement,
   TextareaHTMLAttributes<HTMLTextAreaElement> & { label?: string; error?: string }
 >(function Textarea({ label, error, id, className = '', ...props }, ref) {
-  const areaId = id ?? props.name
+  const autoId = useId()
+  const areaId = id ?? props.name ?? autoId
   return (
     <div className="flex flex-col gap-1.5 w-full">
       {label && (

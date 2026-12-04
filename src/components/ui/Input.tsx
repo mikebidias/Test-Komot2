@@ -1,4 +1,4 @@
-import { forwardRef, type InputHTMLAttributes } from 'react'
+import { forwardRef, useId, type InputHTMLAttributes } from 'react'
 
 interface InputProps extends InputHTMLAttributes<HTMLInputElement> {
   label?: string
@@ -10,7 +10,8 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(function Input(
   { label, hint, error, className = '', id, ...props },
   ref
 ) {
-  const inputId = id ?? props.name
+  const autoId = useId()
+  const inputId = id ?? props.name ?? autoId
   return (
     <div className="flex flex-col gap-1.5 w-full">
       {label && (
