@@ -2,6 +2,10 @@
 @import './core/theme/tokens.css';
 
 @theme {
+  --breakpoint-md: 37.5rem;
+  --breakpoint-lg: 56.25rem;
+  --breakpoint-xl: 75rem;
+
   --font-display: 'Space Grotesk', sans-serif;
   --font-body: 'Inter', sans-serif;
 
@@ -138,4 +142,59 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+@keyframes sheet-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes pop-in {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes heart-pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.25); }
+  100% { transform: scale(1); }
+}
+.anim-sheet { animation: sheet-up 0.3s cubic-bezier(0, 0, 0.2, 1); }
+.anim-fade { animation: fade-in 0.2s ease-out; }
+.anim-pop { animation: pop-in 0.2s cubic-bezier(0, 0, 0.2, 1); }
+.anim-toast { animation: toast-in 0.3s cubic-bezier(0, 0, 0.2, 1); }
+.anim-heart { animation: heart-pop 0.3s ease-out; }
+
+input[type='range'].komot-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: var(--bg-tertiary);
+  outline: none;
+}
+input[type='range'].komot-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: var(--accent-primary);
+  border: 3px solid var(--bg-secondary);
+  box-shadow: var(--elevation-2);
+  cursor: pointer;
+}
+input[type='range'].komot-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--accent-primary);
+  border: 3px solid var(--bg-secondary);
+  box-shadow: var(--elevation-2);
+  cursor: pointer;
 }

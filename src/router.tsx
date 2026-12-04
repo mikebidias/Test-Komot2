@@ -1,10 +1,22 @@
-import { createBrowserRouter, Navigate } from 'react-router-dom'
+import { createBrowserRouter, Navigate, type RouteObject } from 'react-router-dom'
 import { LandingPage } from '@/features/auth/LandingPage'
 import { AuthGatewayPage } from '@/features/auth/AuthGatewayPage'
 import { LoginPage } from '@/features/auth/LoginPage'
 import { SignupPage } from '@/features/auth/SignupPage'
 import { ProOnboardingPage } from '@/features/auth/ProOnboardingPage'
-import { GuestBanner } from '@/components/layout/GuestBanner'
+import { AppShell } from '@/components/layout/AppShell'
+import { HomePage } from '@/features/home/HomePage'
+import { SearchPage } from '@/features/search/SearchPage'
+import { ResultsPage } from '@/features/results/ResultsPage'
+import { EstablishmentPage } from '@/features/establishment/EstablishmentPage'
+import { EstablishmentMapPage } from '@/features/establishment/EstablishmentMapPage'
+import { ReviewsListPage } from '@/features/reviews/ReviewsListPage'
+import { ReviewCreatePage } from '@/features/reviews/ReviewCreatePage'
+import { MyReviewsPage } from '@/features/reviews/MyReviewsPage'
+import { FavoritesPage } from '@/features/favorites/FavoritesPage'
+import { ProfilePage } from '@/features/profile/ProfilePage'
+import { MapPreferencesPage } from '@/features/profile/MapPreferencesPage'
+import { NotificationsPage } from '@/features/notifications/NotificationsPage'
 import { OnboardingWelcomePage } from '@/features/onboarding/OnboardingWelcomePage'
 import { OnboardingCityPage } from '@/features/onboarding/OnboardingCityPage'
 import { OnboardingInterestsPage } from '@/features/onboarding/OnboardingInterestsPage'
@@ -12,22 +24,10 @@ import { OnboardingLocationPage } from '@/features/onboarding/OnboardingLocation
 import { OnboardingNotificationsPage } from '@/features/onboarding/OnboardingNotificationsPage'
 import { OnboardingDonePage } from '@/features/onboarding/OnboardingDonePage'
 import { PlaceholderPage } from '@/components/layout/PlaceholderPage'
-import { BottomNav } from '@/components/layout/BottomNav'
-import { Outlet } from 'react-router-dom'
-
-function AppShell() {
-  return (
-    <div className="pb-16 md:pb-0">
-      <GuestBanner />
-      <Outlet />
-      <BottomNav />
-    </div>
-  )
-}
 
 // Toutes les routes de l'app existent dès la Phase 0 (navigation réelle).
 // Les PlaceholderPage sont remplacés phase par phase.
-export const router = createBrowserRouter([
+export const routes: RouteObject[] = [
   { path: '/', element: <LandingPage /> },
   { path: '/auth', element: <AuthGatewayPage /> },
   { path: '/login', element: <LoginPage /> },
@@ -47,15 +47,24 @@ export const router = createBrowserRouter([
   {
     element: <AppShell />,
     children: [
-      { path: '/home', element: <PlaceholderPage title="Accueil" phase={3} /> },
-      { path: '/search', element: <PlaceholderPage title="Recherche" phase={3} /> },
-      { path: '/favorites', element: <PlaceholderPage title="Favoris" phase={3} /> },
-      { path: '/profile', element: <PlaceholderPage title="Profil" phase={3} /> },
-      { path: '/establishment/:id', element: <PlaceholderPage title="Fiche établissement" phase={3} /> },
+      { path: '/home', element: <HomePage /> },
+      { path: '/search', element: <SearchPage /> },
+      { path: '/results', element: <ResultsPage /> },
+      { path: '/favorites', element: <FavoritesPage /> },
+      { path: '/reviews', element: <MyReviewsPage /> },
+      { path: '/profile', element: <ProfilePage /> },
+      { path: '/profile/map-preferences', element: <MapPreferencesPage /> },
+      { path: '/notifications', element: <NotificationsPage /> },
+      { path: '/establishment/:id', element: <EstablishmentPage /> },
+      { path: '/establishment/:id/map', element: <EstablishmentMapPage /> },
+      { path: '/establishment/:id/reviews', element: <ReviewsListPage /> },
+      { path: '/establishment/:id/review', element: <ReviewCreatePage /> },
     ],
   },
   { path: '/pro/dashboard', element: <PlaceholderPage title="Dashboard Établissement" phase={4} /> },
   { path: '/admin', element: <PlaceholderPage title="Admin" phase={6} /> },
   { path: '/404', element: <PlaceholderPage title="Page introuvable" phase={7} /> },
   { path: '*', element: <Navigate to="/404" replace /> },
-])
+]
+
+export const router = createBrowserRouter(routes)
