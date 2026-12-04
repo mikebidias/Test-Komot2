@@ -48,6 +48,39 @@ import {
   DoorOpen,
   PartyPopper,
   Building2,
+  Trash2,
+  FolderPlus,
+  LogOut,
+  LogIn,
+  ThumbsUp,
+  ThumbsDown,
+  Flag,
+  Copy,
+  Map,
+  List,
+  ArrowUpDown,
+  ChevronLeft,
+  ChevronUp,
+  Maximize2,
+  Flame,
+  Sparkles,
+  Tag,
+  Info,
+  CircleHelp,
+  FileText,
+  BookOpen,
+  LayoutDashboard,
+  ShieldCheck,
+  Route,
+  LayoutGrid,
+  Car,
+  Footprints,
+  Motorbike,
+  CarTaxiFront,
+  Share,
+  Layers,
+  BellOff,
+  Mail,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -97,6 +130,39 @@ export type IconName =
   | 'system_door'
   | 'system_confetti'
   | 'admin_establishment'
+  | 'transport_car'
+  | 'transport_walk'
+  | 'transport_moto'
+  | 'transport_taxi'
+  | 'action_share_native'
+  | 'system_layers'
+  | 'system_bell_off'
+  | 'system_mail'
+  | 'action_delete'
+  | 'action_list_add'
+  | 'action_logout'
+  | 'action_login'
+  | 'action_thumb_up'
+  | 'action_thumb_down'
+  | 'action_flag'
+  | 'action_copy'
+  | 'action_map'
+  | 'action_list'
+  | 'action_sort'
+  | 'action_chevron_left'
+  | 'action_chevron_up'
+  | 'action_expand'
+  | 'status_trending'
+  | 'status_new'
+  | 'status_promo'
+  | 'system_info'
+  | 'system_help'
+  | 'system_file'
+  | 'system_menu_book'
+  | 'system_dashboard'
+  | 'system_shield'
+  | 'gps_distance'
+  | 'category_all'
 
 // Icônes génériques → composant Lucide correspondant.
 const LUCIDE: Partial<Record<IconName, LucideIcon>> = {
@@ -142,6 +208,39 @@ const LUCIDE: Partial<Record<IconName, LucideIcon>> = {
   system_door: DoorOpen,
   system_confetti: PartyPopper,
   admin_establishment: Building2,
+  transport_car: Car,
+  transport_walk: Footprints,
+  transport_moto: Motorbike,
+  transport_taxi: CarTaxiFront,
+  action_share_native: Share,
+  system_layers: Layers,
+  system_bell_off: BellOff,
+  system_mail: Mail,
+  action_delete: Trash2,
+  action_list_add: FolderPlus,
+  action_logout: LogOut,
+  action_login: LogIn,
+  action_thumb_up: ThumbsUp,
+  action_thumb_down: ThumbsDown,
+  action_flag: Flag,
+  action_copy: Copy,
+  action_map: Map,
+  action_list: List,
+  action_sort: ArrowUpDown,
+  action_chevron_left: ChevronLeft,
+  action_chevron_up: ChevronUp,
+  action_expand: Maximize2,
+  status_trending: Flame,
+  status_new: Sparkles,
+  status_promo: Tag,
+  system_info: Info,
+  system_help: CircleHelp,
+  system_file: FileText,
+  system_menu_book: BookOpen,
+  system_dashboard: LayoutDashboard,
+  system_shield: ShieldCheck,
+  gps_distance: Route,
+  category_all: LayoutGrid,
 }
 
 interface IconProps extends Omit<SVGProps<SVGSVGElement>, 'color' | 'strokeWidth'> {

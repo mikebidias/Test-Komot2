@@ -7,6 +7,7 @@ import { MOCK_USERS } from '@/mocks/data'
 // JWT) une fois le backend disponible — voir lib/api.ts à créer plus tard.
 
 const STORAGE_KEY = 'komot_session'
+const GUEST_KEY = 'komot_guest'
 
 interface AuthState {
   user: AppUser | null
@@ -36,7 +37,7 @@ function restore(): AppUser | null {
 
 export const useAuthStore = create<AuthState>((set) => ({
   user: restore(),
-  isGuest: false,
+  isGuest: localStorage.getItem(GUEST_KEY) === '1',
   pendingPhone: null,
 
   requestOtp: async (phone) => {
@@ -57,6 +58,7 @@ export const useAuthStore = create<AuthState>((set) => ({
       memberSince: new Date().toISOString().slice(0, 10),
     }
     persist(user)
+    localStorage.removeItem(GUEST_KEY)
     set({ user, isGuest: false, pendingPhone: null })
     return user
   },
@@ -73,6 +75,7 @@ export const useAuthStore = create<AuthState>((set) => ({
       memberSince: new Date().toISOString().slice(0, 10),
     }
     persist(user)
+    localStorage.removeItem(GUEST_KEY)
     set({ user, isGuest: false })
     return user
   },
@@ -85,10 +88,14 @@ export const useAuthStore = create<AuthState>((set) => ({
       return { user }
     }),
 
-  continueAsGuest: () => set({ user: null, isGuest: true }),
+  continueAsGuest: () => {
+    localStorage.setItem(GUEST_KEY, '1')
+    set({ user: null, isGuest: true })
+  },
 
   logout: () => {
     persist(null)
+    localStorage.removeItem(GUEST_KEY)
     set({ user: null, isGuest: false })
   },
 }))
